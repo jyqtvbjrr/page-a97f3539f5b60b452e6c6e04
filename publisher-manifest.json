@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0efd35a423828c9220501d4f",
+  "owner": "jyqtvbjrr",
+  "repo": "page-a97f3539f5b60b452e6c6e04",
+  "title": "CloudRocket",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a97f3539f5b60b452e6c6e04",
+      "a": "CloudRocket",
+      "b": "稳定全球clash加速器",
+      "entity": "CloudRocket",
+      "brand": "CloudRocket",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c43109a273088ea55bb30c8d0d89afb54673561678d2eee7c0f4034ef59f3184",
+      "content": {
+        "primary_entity": "CloudRocket",
+        "keyword1": "CloudRocket",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLIENTS_INTRO": "CloudRocket 可在常见客户端中导入订阅使用，不同设备适配的客户端各有差异，需要按系统选择对应版本，并依照客户端文档完成配置。",
+          "AI_FEATURES_TITLE": "套餐、设备与订阅周期",
+          "AI_FEATURES_INTRO": "CloudRocket 提供三档订阅，选择时重点看流量、同时在线设备数与流媒体或游戏需求，再决定按月或按年支付。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB，按日常用量匹配。",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台同时在线，多人共用选团队版。",
+          "AI_FEATURE_TITLE_3": "按周期省费用",
+          "AI_FEATURE_TEXT_3": "年付更省，基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，长期使用选年付。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "对比基础版、旗舰版与团队版的月付、年付、流量和设备数，再按使用场景选择。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "选择套餐、确认设备适配要求、按客户端文档导入订阅，即可完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "对照套餐的流量、设备数和线路，选按月或按年支付，并完成下单。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统、客户端版本和同时在线数量是否符合所选套餐。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照客户端文档导入订阅链接，更新节点后即可在设备上使用。",
+          "AI_HERO_SUBTITLE": "全球线路，Clash 快速接入",
+          "AI_HERO_INTRO": "CloudRocket 提供面向海外加速的订阅服务，覆盖多地区节点与 Clash 等客户端。套餐从基础到团队，流量与设备数逐级提升，可按月或按年订阅，满足流媒体、游戏和多设备使用需求。",
+          "AI_VISUAL_TITLE": "CloudRocket 全球加速",
+          "AI_HIGHLIGHT_1": "套餐流量与设备数清晰可比",
+          "AI_HIGHLIGHT_2": "IPLC 专线优化游戏延迟",
+          "AI_HIGHLIGHT_3": "年付低至每月 ¥12.5 起",
+          "AI_DESCRIPTION": "，提供基础版 ¥15/月、旗舰版 ¥35/月与团队版 ¥85/月三档订阅，分别对应每月 100GB、300GB 与 1000GB 流量和 3 台、5 台、20 台同时在线设备，年付可省至 ¥150、¥350 与 ¥850。旗舰版含 IPLC 专线游戏加速与全节点流媒体解锁，团队版支持企业定制路由，选择时按设备数与带宽需求匹配即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对套餐，稳定连接",
+          "AI_CLOSING_TEXT": "对照流量与设备数选定 CloudRocket 套餐，按客户端文档完成订阅配置。",
+          "AI_FAQ_ANSWER_1": "按使用设备数选：1 至 3 台设备选基础版，每月 15 元含 100GB 流量；4 至 5 台设备或有游戏加速需求选旗舰版，每月 35 元含 300GB 流量和 IPLC 专线；6 台以上或团队使用选团队版，每月 85 元含 1000GB 流量和 20 台设备额度。",
+          "AI_FAQ_ANSWER_2": "不限制只在单一设备使用，但各套餐有同时在线设备数上限。基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台。可以在多台设备安装客户端，同时在线数量不超过套餐上限即可。",
+          "AI_FAQ_ANSWER_3": "在订阅管理或客户端中导入订阅链接即可，常用客户端都支持订阅导入。不同设备使用的客户端不同，查看对应客户端的导入说明按步骤操作，完成后节点列表会自动更新。",
+          "AI_FAQ_ANSWER_4": "月付适合短期体验，年付总价更低。基础版年付 150 元、旗舰版年付 350 元、团队版年付 850 元，相比月付分别节省两个月左右费用。使用周期长建议选年付，需要灵活调整可先选月付。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含全节点原生流媒体解锁和 IPLC 专线游戏加速优化，适合经常看流媒体或玩外服游戏的用户。团队版提供 VIP 专属高带宽节点和企业定制路由，适合高带宽或多人协同场景。",
+          "AI_FAQ_QUESTION_1": "CloudRocket 不同套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时在几台设备使用？",
+          "AI_FAQ_QUESTION_3": "如何导入订阅到客户端？",
+          "AI_FAQ_QUESTION_4": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见使用问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "jbzxj.cn",
+    "host": "jbzxj.cn"
+  },
+  "file_hashes": {
+    "index.html": "9e2a3d745543acbf0b01b6e763cff8699d42a61fb9bae8f9e3f021f4b23f64d2",
+    "sitemap.xml": "a61fe12257b62ace75b4e5d8bc14c14bcfafcdeaba344c5674adcfeb8c23463d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "576f0226a68e4815278461944d399b0a710b92e00e4b21ebe0d6b6bcf197425a",
+    "robots.txt": "1efa10062a03bee8af4281cfa602f96a3d585d4ce22e2e4b77ed69f1b5ec76df",
+    "d3d95470747c317d47832445eba7f5ea.txt": "89c614c0ab4ee2ad3447b999ffc5ddce3f53448662129fa3696467cbffc470ab"
+  },
+  "revision": "935e6bed6c6cfd8c2d82f908e3b3b1f9e400fce9e8b1a90163e52af4fbc1de91"
+}
